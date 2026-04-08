@@ -35,7 +35,7 @@
     "@sentry/nextjs": "^8.34.0",
     "@spotlightjs/spotlight": "^2.5.0",
     "@t3-oss/env-nextjs": "^0.11.1",
-    "drizzle-orm": "^0.35.1",
+    "drizzle-orm": "^0.45.2",
     "next": "^14.2.15",
     "next-intl": "^3.21.1",
     "pg": "^8.13.0",
